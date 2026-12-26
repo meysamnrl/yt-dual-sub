@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Dual Subtitles",
+  "version": "1.0.0",
+  "description": "نمایش همزمان زیرنویس اصلی و ترجمه خودکار رایگان یوتیوب با قابلیت شخصی‌سازی",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "تنظیمات زیرنویس دوزبانه"
+  },
+  
+  "icons": {
+  "128": "icon.png"
+    },
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["page-bridge.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

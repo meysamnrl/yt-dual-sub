@@ -1,0 +1,31 @@
+.yt-ds-hide-native .ytp-caption-window-container {
+  display: none !important;
+}
+
+.yt-ds-box {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  max-width: 82%;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: rgba(20, 18, 16, 0.72);
+  backdrop-filter: blur(2px);
+  text-align: center;
+  line-height: 1.45;
+  font-family: Vazirmatn, Tahoma, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  z-index: 60;
+  cursor: grab;
+  user-select: none;
+  display: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.yt-ds-box:hover {
+  box-shadow: 0 0 0 1px rgba(245, 230, 202, 0.45);
+}
+
+.yt-ds-box.yt-ds-dragging {
+  cursor: grabbing;
+  box-shadow: 0 0 0 1.5px rgba(245, 230, 202, 0.85);
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dual Subtitles</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="panel">
+    <header class="header">
+      <div class="title-group">
+        <h1>زیرنویس دوزبانه</h1>
+        <span class="subtitle">یوتیوب رایگان</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <label for="targetLang">زبان ترجمه خودکار</label>
+        <select id="targetLang">
+          <option value="fa">فارسی</option>
+          <option value="en">انگلیسی</option>
+          <option value="tr">ترکی استانبولی</option>
+          <option value="de">آلمانی</option>
+          <option value="fr">فرانسوی</option>
+          <option value="ar">عربی</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <span>زیرنویس اصلی</span>
+        <label class="switch small">
+          <input type="checkbox" id="origEnabled" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="row">
+        <label for="origSize">اندازه فونت (<span id="origSizeVal">20</span>px)</label>
+        <input type="range" id="origSize" min="14" max="42" />
+      </div>
+      <div class="row">
+        <label for="origColor">رنگ متن</label>
+        <input type="color" id="origColor" />
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <span>زیرنویس ترجمه</span>
+        <label class="switch small">
+          <input type="checkbox" id="transEnabled" />
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="row">
+        <label for="transSize">اندازه فونت (<span id="transSizeVal">22</span>px)</label>
+        <input type="range" id="transSize" min="14" max="42" />
+      </div>
+      <div class="row">
+        <label for="transColor">رنگ متن</label>
+        <input type="color" id="transColor" />
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="resetPos" class="btn-secondary">بازگردانی موقعیت زیرنویس‌ها</button>
+      <p class="hint">هر زیرنویس را می‌توانید با ماوس روی ویدیو جابجا کنید.</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
