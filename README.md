@@ -58,4 +58,33 @@ Most dual-subtitle extensions for YouTube require paid subscriptions or third-pa
 4. **Load Unpacked:**
    - Click **Load unpacked** and select the extracted project folder.
 5. **Start Watching:**
-   - Open any YouTube video with captions and make sure the native **CC** button
+   - Open any YouTube video with captions and make sure the native **CC** button on the YouTube player is turned **ON**.
+
+---
+
+## Project Structure
+
+```text
+youtube-dual-subtitles/
+├── manifest.json     # Manifest V3 configuration and permissions
+├── page-bridge.js    # Intercepts signed YouTube timedtext URLs in MAIN world
+├── content.js        # Subtitle parsing, sentence merging, translation, sync & drag logic
+├── style.css         # Custom subtitle overlay styling
+├── popup.html        # Settings panel layout
+├── popup.css         # Dark-nude minimalist styling
+├── popup.js          # Settings state synced via chrome.storage.sync
+└── icon.png          # 128x128 extension icon
+```
+
+---
+
+## Troubleshooting
+
+- **Subtitles are not showing:** Ensure YouTube's native **CC** button is enabled on the player. The extension relies on the player generating the initial caption request.
+- **Subtitle box dragged off-screen:** Open the extension popup and click **Reset Subtitles Position** to restore default coordinates.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
