@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Manifest-V3-orange.svg" alt="Manifest V3">
-  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License">
-  <img src="https://img.shields.io/badge/Platform-Chrome%20%7C%20Edge%20%7C%20Brave-lightgrey.svg" alt="Compatible Browsers">
-  <img src="https://img.shields.io/badge/Cost-100%25%20Free-green.svg" alt="Free">
+  <img src="[https://img.shields.io/badge/Manifest-V3-orange.svg](https://img.shields.io/badge/Manifest-V3-orange.svg)" alt="Manifest V3">
+  <img src="[https://img.shields.io/badge/License-MIT-blue.svg](https://img.shields.io/badge/License-MIT-blue.svg)" alt="MIT License">
+  <img src="[https://img.shields.io/badge/Platform-Chrome%20%7C%20Edge%20%7C%20Brave-lightgrey.svg](https://img.shields.io/badge/Platform-Chrome%20%7C%20Edge%20%7C%20Brave-lightgrey.svg)" alt="Compatible Browsers">
+  <img src="[https://img.shields.io/badge/Cost-100%25%20Free-green.svg](https://img.shields.io/badge/Cost-100%25%20Free-green.svg)" alt="Free">
 </p>
 
 ---
@@ -48,7 +48,7 @@ Most dual-subtitle extensions for YouTube require paid subscriptions or third-pa
 1. **Download the Extension:**
    - Clone the repository:
      ```bash
-     git clone [https://github.com/YOUR_USERNAME/youtube-dual-subtitles.git](https://github.com/YOUR_USERNAME/youtube-dual-subtitles.git)
+     git clone https://github.com/YOUR_USERNAME/youtube-dual-subtitles.git
      ```
    - Or download the latest `.zip` file from the **Releases** page and extract it.
 2. **Open Chrome Extensions:**
@@ -58,32 +58,4 @@ Most dual-subtitle extensions for YouTube require paid subscriptions or third-pa
 4. **Load Unpacked:**
    - Click **Load unpacked** and select the extracted project folder.
 5. **Start Watching:**
-   - Open any YouTube video with captions and make sure the native **CC** button on the YouTube player is turned **ON**.
-
----
-
-## Project Structure
-
-```text
-youtube-dual-subtitles/
-├── manifest.json     # Manifest V3 configuration and permissions
-├── page-bridge.js    # Intercepts signed YouTube timedtext URLs in MAIN world
-├── content.js        # Subtitle parsing, sentence merging, translation, sync & drag logic
-├── style.css         # Custom subtitle overlay styling
-├── popup.html        # Settings panel layout
-├── popup.css         # Dark-nude minimalist styling
-├── popup.js          # Settings state synced via chrome.storage.sync
-└── icon.png          # 128x128 extension icon
-
----
-
-## Troubleshooting
-
-- **Subtitles are not showing:** Ensure YouTube's native **CC** button is enabled on the player. The extension relies on the player generating the initial caption request.
-- **Subtitle box dragged off-screen:** Open the extension popup and click **Reset Subtitles Position** to restore default coordinates.
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+   - Open any YouTube video with captions and make sure the native **CC** button
