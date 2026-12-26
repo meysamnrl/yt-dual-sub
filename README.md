@@ -74,3 +74,16 @@ youtube-dual-subtitles/
 ├── popup.css         # Dark-nude minimalist styling
 ├── popup.js          # Settings state synced via chrome.storage.sync
 └── icon.png          # 128x128 extension icon
+
+---
+
+## Troubleshooting
+
+- **Subtitles are not showing:** Ensure YouTube's native **CC** button is enabled on the player. The extension relies on the player generating the initial caption request.
+- **Subtitle box dragged off-screen:** Open the extension popup and click **Reset Subtitles Position** to restore default coordinates.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
